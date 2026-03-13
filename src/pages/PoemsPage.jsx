@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import ContentCard from '../components/ContentCard.jsx';
-import CategoryNav from '../components/CategoryNav.jsx';
 
 const PoemsPage = () => {
   const [activeCategory, setActiveCategory] = useState('all');
